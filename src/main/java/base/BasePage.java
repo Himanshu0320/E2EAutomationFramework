@@ -33,4 +33,9 @@ public class BasePage {
     protected WebElement waitForElementVisible(By locator) {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
     }
+
+	public static WebDriver getDriver() {
+		// TODO Auto-generated method stub
+		return null;
+	}
 }
